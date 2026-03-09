@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comunicación interna - Restaurante UdeM</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div>
+      <div class="header-logo">Restaurante UdeM &mdash; Sistema Interno</div>
+      <div class="header-sub">Panel de administración interna &bull; Uso exclusivo del personal autorizado</div>
+    </div>
+    <span class="header-badge">v2.3.1</span>
+  </header>
+
+  <!-- BODY -->
+  <div class="site-body">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-section-title">Navegación</div>
+      <nav>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/status">Estado del sistema</a></li>
+          <li><a href="/docs">Documentación interna</a></li>
+          <li><a href="/diagnostics">Archivos de diagnóstico</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+      <h1 class="page-title">Registros de comunicación interna</h1>
+      <p class="page-subtitle">Módulo de mantenimiento &bull; Bandeja de mensajes del administrador</p>
+
+      <div class="internal-note" style="margin-bottom: 20px;">
+        <strong>Aviso del sistema:</strong> Este módulo almacena registros de mensajes internos del administrador del restaurante
+        como parte del protocolo de auditoría de red. Los mensajes a continuación fueron capturados
+        automáticamente por el sistema de monitoreo.
+      </div>
+
+      <!-- ── HILO 1: Tavo ↔ Proveedor ─────────────────────────── -->
+      <div class="panel">
+        <div class="thread-header">Hilo #1 &mdash; tavo.restau &harr; proveedor@elpaisa.co &bull; Esta semana</div>
+
+        <div class="thread">
+
+          <div class="message">
+            <div class="message-avatar prov">EP</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>proveedor@elpaisa.co</strong> &mdash; Lun 09:14</div>
+              <div class="message-text">Tavo, la factura del martes ya quedó lista. La ajusté a $4.850.000 como acordamos. ¿Le doy el visto bueno?</div>
+            </div>
+          </div>
+
+          <div class="message own">
+            <div class="message-avatar tavo">TV</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>tavo.restau</strong> &mdash; Lun 09:31</div>
+              <div class="message-text">Sí dale. La UdeM aprueba sin chistar hasta 5 palos. ¿Y lo mío queda en cuánto esta vez?</div>
+            </div>
+          </div>
+
+          <div class="message">
+            <div class="message-avatar prov">EP</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>proveedor@elpaisa.co</strong> &mdash; Lun 09:44</div>
+              <div class="message-text">Tu comisión son $820.000. Te los paso en efectivo el viernes cuando recoja el pedido. Igual de siempre.</div>
+            </div>
+          </div>
+
+          <div class="message own">
+            <div class="message-avatar tavo">TV</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>tavo.restau</strong> &mdash; Lun 09:47</div>
+              <div class="message-text">Perfecto. Recuerda: por la entrada de atrás del bloque 9, después de las 10pm. Y nada de mensajes en el cel, usemos solo este canal.</div>
+            </div>
+          </div>
+
+          <div class="message">
+            <div class="message-avatar prov">EP</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>proveedor@elpaisa.co</strong> &mdash; Lun 10:02</div>
+              <div class="message-text">Claro. Oye, ¿el man de sistemas ya desactivó los registros del módulo de pedidos ese día?</div>
+            </div>
+          </div>
+
+          <div class="message own">
+            <div class="message-avatar tavo">TV</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>tavo.restau</strong> &mdash; Lun 10:08</div>
+              <div class="message-text">Sí, le dije que era un mantenimiento programado. No sabe nada. Estamos bien.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── HILO 2: Tavo ↔ Camilo (cómplice interno) ──────────── -->
+      <div class="panel">
+        <div class="thread-header">Hilo #2 &mdash; tavo.restau &harr; camilo.ramirez &bull; Esta semana</div>
+
+        <div class="thread">
+
+          <div class="message">
+            <div class="message-avatar camilo">CR</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>camilo.ramirez</strong> &mdash; Mié 14:22</div>
+              <div class="message-text">Tavo, compras ya me preguntó por la factura de insumos de la semana pasada. Dicen que no cuadra con el inventario físico que entregaron.</div>
+            </div>
+          </div>
+
+          <div class="message own">
+            <div class="message-avatar tavo">TV</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>tavo.restau</strong> &mdash; Mié 14:35</div>
+              <div class="message-text">Diles que fue una compra de emergencia por el evento del viernes de rectoría. Yo ya hablé con el coordinador académico, él cubre si preguntan.</div>
+            </div>
+          </div>
+
+          <div class="message">
+            <div class="message-avatar camilo">CR</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>camilo.ramirez</strong> &mdash; Mié 14:41</div>
+              <div class="message-text">¿Y si auditoría decide cruzar facturas con el sistema? Están revisando el mes entero, Tavo.</div>
+            </div>
+          </div>
+
+          <div class="message own">
+            <div class="message-avatar tavo">TV</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>tavo.restau</strong> &mdash; Mié 14:49</div>
+              <div class="message-text">Por eso dejé habilitado el módulo de mantenimiento. Si hay que limpiar algo del sistema antes de que lleguen, lo hacemos desde ahí. Tú tranquilo.</div>
+            </div>
+          </div>
+
+          <div class="message">
+            <div class="message-avatar camilo">CR</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>camilo.ramirez</strong> &mdash; Mié 14:52</div>
+              <div class="message-text">Ok, pero apúrate. Y Tavo... esto ya son 3 semanas seguidas. Esto se va a salir de control.</div>
+            </div>
+          </div>
+
+          <div class="message own">
+            <div class="message-avatar tavo">TV</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>tavo.restau</strong> &mdash; Mié 15:01</div>
+              <div class="message-text">El sistema de auditoría no cruza facturas menores a 5 millones de forma automática. Llevamos meses así y nadie ha dicho nada. Confía.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── HILO 3: Nota interna / memo de Tavo ────────────────── -->
+      <div class="panel">
+        <div class="thread-header">Memo interno &mdash; tavo.restau &bull; Borrador sin enviar</div>
+
+        <div class="thread">
+          <div class="message own">
+            <div class="message-avatar tavo">TV</div>
+            <div class="message-body">
+              <div class="message-meta"><strong>tavo.restau</strong> &mdash; Jue 08:05 &mdash; <em>Borrador</em></div>
+              <div class="message-text">Resumen semana:
+- Factura EP ajustada: $4.850.000 (real: $3.200.000 / diferencia: $1.650.000)
+- Comisión recibida: $820.000
+- Prox. entrega: viernes bloque 9 10pm
+- Pendiente: hablar con Carlos en sistemas para extender acceso al módulo de mant. una semana más
+- IMPORTANTE: no dejar nada en el correo corporativo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div>Restaurante Universidad de Medellín &bull; Sistema de Administración Interna &bull; &copy; 2025</div>
+    <div class="footer-disclaimer">
+      Esta aplicación es un recurso con fines exclusivamente educativos. Todo su contenido es ficticio y fue creado para un laboratorio de ciberseguridad.
+      Los nombres, situaciones y datos presentados no corresponden a personas, hechos ni entidades reales.
+    </div>
+  </footer>
+
+</body>
+</html>

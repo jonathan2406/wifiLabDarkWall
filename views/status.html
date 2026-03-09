@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estado del sistema - Restaurante UdeM</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div>
+      <div class="header-logo">Restaurante UdeM &mdash; Sistema Interno</div>
+      <div class="header-sub">Panel de administración interna &bull; Uso exclusivo del personal autorizado</div>
+    </div>
+    <span class="header-badge">v2.3.1</span>
+  </header>
+
+  <!-- BODY -->
+  <div class="site-body">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-section-title">Navegación</div>
+      <nav>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/status" class="active">Estado del sistema</a></li>
+          <li><a href="/docs">Documentación interna</a></li>
+          <li><a href="/diagnostics">Archivos de diagnóstico</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+      <h1 class="page-title">Estado del sistema</h1>
+      <p class="page-subtitle">Monitoreo en tiempo real de los servicios internos</p>
+
+      <div class="panel">
+        <div class="panel-title">Servicios principales</div>
+        <table class="status-table">
+          <thead>
+            <tr>
+              <th>Componente</th>
+              <th>Estado</th>
+              <th>Última verificación</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Sistema de pedidos</td>
+              <td><span class="status-ok">&#10003; Operativo</span></td>
+              <td>Hoy, 09:42 a.m.</td>
+            </tr>
+            <tr>
+              <td>Conexión con cocina</td>
+              <td><span class="status-ok">&#10003; Activa</span></td>
+              <td>Hoy, 09:42 a.m.</td>
+            </tr>
+            <tr>
+              <td>Terminales de caja</td>
+              <td><span class="status-ok">&#10003; Funcionando</span></td>
+              <td>Hoy, 09:40 a.m.</td>
+            </tr>
+            <tr>
+              <td>Último mantenimiento programado</td>
+              <td><span class="status-ok">&#10003; Completado</span></td>
+              <td>Ayer, 11:00 p.m.</td>
+            </tr>
+            <tr>
+              <td>Módulo de facturación</td>
+              <td><span class="status-ok">&#10003; Operativo</span></td>
+              <td>Hoy, 09:42 a.m.</td>
+            </tr>
+            <tr>
+              <td>Sincronización de inventario</td>
+              <td><span class="status-ok">&#10003; Activa</span></td>
+              <td>Hoy, 09:35 a.m.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Red interna</div>
+        <table class="status-table">
+          <thead>
+            <tr>
+              <th>Nodo</th>
+              <th>IP</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Servidor principal</td>
+              <td style="font-family: monospace; font-size: 12px;">10.0.0.1</td>
+              <td><span class="status-ok">&#10003; En línea</span></td>
+            </tr>
+            <tr>
+              <td>Terminal cocina #1</td>
+              <td style="font-family: monospace; font-size: 12px;">10.0.0.10</td>
+              <td><span class="status-ok">&#10003; En línea</span></td>
+            </tr>
+            <tr>
+              <td>Terminal cocina #2</td>
+              <td style="font-family: monospace; font-size: 12px;">10.0.0.11</td>
+              <td><span class="status-ok">&#10003; En línea</span></td>
+            </tr>
+            <tr>
+              <td>Caja 1</td>
+              <td style="font-family: monospace; font-size: 12px;">10.0.0.20</td>
+              <td><span class="status-ok">&#10003; En línea</span></td>
+            </tr>
+            <tr>
+              <td>Caja 2</td>
+              <td style="font-family: monospace; font-size: 12px;">10.0.0.21</td>
+              <td><span class="status-ok">&#10003; En línea</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Personal con acceso activo al sistema</div>
+        <table class="status-table">
+          <thead>
+            <tr>
+              <th>Usuario</th>
+              <th>Rol</th>
+              <th>Último acceso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-family: monospace; font-size: 12px;">tavo.restau</td>
+              <td>Administrador del restaurante</td>
+              <td>Hoy, 15:01</td>
+            </tr>
+            <tr>
+              <td style="font-family: monospace; font-size: 12px;">camilo.ramirez</td>
+              <td>Coordinador administrativo</td>
+              <td>Hoy, 08:50</td>
+            </tr>
+            <tr>
+              <td style="font-family: monospace; font-size: 12px;">carlos.sis</td>
+              <td>Soporte técnico de sistemas</td>
+              <td>Ayer, 11:30</td>
+            </tr>
+            <tr>
+              <td style="font-family: monospace; font-size: 12px;">martha.caja</td>
+              <td>Operaria caja 1</td>
+              <td>Hoy, 12:15</td>
+            </tr>
+            <tr>
+              <td style="font-family: monospace; font-size: 12px;">jose.cocina</td>
+              <td>Operario terminal cocina #1</td>
+              <td>Hoy, 11:48</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="internal-note">
+        <strong>Nota del administrador:</strong> Para revisiones de tráfico de red, consultar las capturas generadas
+        por el administrador del sistema disponibles en la sección de
+        <a href="/diagnostics">Archivos de diagnóstico</a>.
+      </div>
+    </main>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div>Restaurante Universidad de Medellín &bull; Sistema de Administración Interna &bull; &copy; 2025</div>
+    <div class="footer-disclaimer">
+      Esta aplicación es un recurso con fines exclusivamente educativos. Todo su contenido es ficticio y fue creado para un laboratorio de ciberseguridad.
+      Los nombres, situaciones y datos presentados no corresponden a personas, hechos ni entidades reales.
+    </div>
+  </footer>
+
+</body>
+</html>

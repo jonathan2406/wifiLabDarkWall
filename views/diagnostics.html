@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archivos de diagnóstico - Restaurante UdeM</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div>
+      <div class="header-logo">Restaurante UdeM &mdash; Sistema Interno</div>
+      <div class="header-sub">Panel de administración interna &bull; Uso exclusivo del personal autorizado</div>
+    </div>
+    <span class="header-badge">v2.3.1</span>
+  </header>
+
+  <!-- BODY -->
+  <div class="site-body">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-section-title">Navegación</div>
+      <nav>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/status">Estado del sistema</a></li>
+          <li><a href="/docs">Documentación interna</a></li>
+          <li><a href="/diagnostics" class="active">Archivos de diagnóstico</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+      <h1 class="page-title">Archivos de diagnóstico</h1>
+      <p class="page-subtitle">Capturas de red y registros de sistema disponibles para el personal técnico</p>
+
+      <div class="panel">
+        <div class="panel-title">Archivos disponibles</div>
+
+        <ul class="file-list">
+
+          <li class="file-item">
+            <div class="file-icon">&#128190;</div>
+            <div class="file-info">
+              <div class="file-name">traffic_capture.pcap</div>
+              <div class="file-desc">
+                Captura de tráfico generada durante pruebas internas de red solicitadas por el
+                administrador del restaurante. Incluye tráfico entre los nodos internos de la semana actual.
+              </div>
+              <div class="file-meta">Generado: esta semana &bull; Nodos: red interna (10.0.0.x) &bull; Formato: PCAP (Wireshark)</div>
+              <a class="btn-download" href="/files/traffic_capture.pcap" download>&#8595; Descargar</a>
+            </div>
+          </li>
+
+          <li class="file-item">
+            <div class="file-icon">&#128196;</div>
+            <div class="file-info">
+              <div class="file-name">system_log_semana.txt</div>
+              <div class="file-desc">
+                Registro de eventos del sistema correspondiente a la semana de mantenimiento.
+              </div>
+              <div class="file-meta">Generado automáticamente &bull; Acceso restringido al administrador</div>
+              <span style="font-size: 11px; color: #c07a7a; display:inline-block; margin-top:6px;">
+                &#9888; Acceso restringido &mdash; Contacte al administrador del sistema
+              </span>
+            </div>
+          </li>
+
+          <li class="file-item">
+            <div class="file-icon">&#128196;</div>
+            <div class="file-info">
+              <div class="file-name">backup_pedidos_2025.sql</div>
+              <div class="file-desc">
+                Respaldo de la base de datos de pedidos del mes anterior.
+              </div>
+              <div class="file-meta">Generado automáticamente &bull; Acceso restringido al administrador</div>
+              <span style="font-size: 11px; color: #c07a7a; display:inline-block; margin-top:6px;">
+                &#9888; Acceso restringido &mdash; Contacte al administrador del sistema
+              </span>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+
+      <div class="internal-note">
+        <strong>Aviso:</strong> Los archivos de captura de tráfico son generados periódicamente por el
+        sistema. Si requiere capturas adicionales o de fechas específicas, comuníquese con el
+        administrador del sistema.
+      </div>
+    </main>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div>Restaurante Universidad de Medellín &bull; Sistema de Administración Interna &bull; &copy; 2025</div>
+    <div class="footer-disclaimer">
+      Esta aplicación es un recurso con fines exclusivamente educativos. Todo su contenido es ficticio y fue creado para un laboratorio de ciberseguridad.
+      Los nombres, situaciones y datos presentados no corresponden a personas, hechos ni entidades reales.
+    </div>
+  </footer>
+
+</body>
+</html>

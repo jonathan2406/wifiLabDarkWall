@@ -1,0 +1,12 @@
+{
+  "name": "restaurante-udem-sistema-interno",
+  "version": "1.0.0",
+  "description": "Sistema interno de administración del restaurante - Universidad de Medellín",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
